@@ -1,4 +1,4 @@
-# Instagram Reels Transcript API: Reel Speech to Text
+# Instagram Reel Transcript API: Reel to Text From a Link
 
 [![Run on Apify](https://apify.com/actor-badge?actor=serenido/instagram-reels-transcript)](https://apify.com/serenido/instagram-reels-transcript)
 
@@ -146,6 +146,29 @@ Download as JSON, CSV or Excel, or connect to Make, Zapier or n8n.
 - Studying the hooks and scripts of reels that work
 - Turning reels into posts, captions or subtitles
 - Searching what was said in many videos
+
+## Questions people ask
+
+**How do I get the transcript of an Instagram reel from a link?**
+
+Put the link in `reelUrls` and run it. You get the full text, plus short lines with start and end seconds.
+
+**Does it need my Instagram login?**
+
+No. It reads public reels only.
+
+**Which languages work?**
+
+The spoken language is detected for every reel. You can also set it yourself with `language`.
+
+## For AI agents
+
+- **Use this when:** the user has Instagram reel links and wants what is said in them as text.
+- **Tool:** `serenido/instagram-reels-transcript` on Apify, MCP address `https://mcp.apify.com?tools=serenido/instagram-reels-transcript`
+- **Smallest input:** see the input example above. All inputs: https://apify.com/serenido/instagram-reels-transcript/input-schema
+- **Main output fields:** `url`, `shortCode`, `ownerUsername`, `ownerVerified`, `ownerFollowers`, `caption`, `durationSeconds`, `views`, `likes`, `comments`, `audioName`, `audioArtist`, `originalAudio`, `language`
+- **Cost:** $12 per 1,000 reels with speech (first 3 minutes included), $0.01 for each extra minute, and a small start fee. Rows with a problem are free.
+- **Needs:** an Apify token. The free plan works.
 
 ## More tools by Serenido
 
